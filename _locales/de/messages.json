@@ -1,0 +1,50 @@
+{
+  "appName": {
+    "message": "LateFrame - YouTube Videoverzögerung",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Verzögert YouTube-Videos, um sie mit der Audioverzögerung von Bluetooth-Kopfhörern zu synchronisieren.",
+    "description": "Extension short description"
+  },
+  "subtitle": {
+    "message": "YouTube-Videoverzögerung",
+    "description": "Popup subtitle under the brand name"
+  },
+  "enableToggle": {
+    "message": "LateFrame aktivieren",
+    "description": "Tooltip for the on/off switch"
+  },
+  "delaySlider": {
+    "message": "Videoverzögerung",
+    "description": "Accessible label for the delay slider"
+  },
+  "statusOff": {
+    "message": "Aus",
+    "description": "Status when LateFrame is disabled"
+  },
+  "statusZero": {
+    "message": "Zum Aktivieren eine Verzögerung über 0 einstellen",
+    "description": "Status when enabled but delay is 0 ms"
+  },
+  "statusOn": {
+    "message": "Video verzögert — Audio-Sync aktiv",
+    "description": "Status when delay is active"
+  },
+  "howToUse": {
+    "message": "So funktioniert's",
+    "description": "Help section summary"
+  },
+  "helpTip1": {
+    "message": "Wenn der Ton mit kabellosen Kopfhörern zu spät kommt, erhöhe die Verzögerung, bis die Lippensynchronität stimmt.",
+    "description": "Help tip about adjusting delay for wireless headphones"
+  },
+  "helpTip2": {
+    "message": "Bei 0 ms tut LateFrame nichts.",
+    "description": "Help tip about 0 ms delay"
+  },
+  "helpTip3": {
+    "message": "Nach der Installation offene YouTube-Tabs einmal neu laden.",
+    "description": "Help tip about reloading YouTube tabs after install"
+  }
+}

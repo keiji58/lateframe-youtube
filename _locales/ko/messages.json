@@ -1,0 +1,50 @@
+{
+  "appName": {
+    "message": "LateFrame - YouTube 영상 지연",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Bluetooth 헤드폰의 오디오 지연에 맞게 YouTube 영상을 지연시킵니다.",
+    "description": "Extension short description"
+  },
+  "subtitle": {
+    "message": "YouTube 영상 지연",
+    "description": "Popup subtitle under the brand name"
+  },
+  "enableToggle": {
+    "message": "LateFrame 활성화",
+    "description": "Tooltip for the on/off switch"
+  },
+  "delaySlider": {
+    "message": "영상 지연",
+    "description": "Accessible label for the delay slider"
+  },
+  "statusOff": {
+    "message": "꺼짐",
+    "description": "Status when LateFrame is disabled"
+  },
+  "statusZero": {
+    "message": "활성화하려면 지연을 0보다 크게 설정하세요",
+    "description": "Status when enabled but delay is 0 ms"
+  },
+  "statusOn": {
+    "message": "영상 지연 중 — 오디오 동기화 활성화",
+    "description": "Status when delay is active"
+  },
+  "howToUse": {
+    "message": "사용 방법",
+    "description": "Help section summary"
+  },
+  "helpTip1": {
+    "message": "무선 헤드폰에서 오디오가 늦게 느껴지면, 입 모양과 소리가 맞을 때까지 지연을 올려보세요.",
+    "description": "Help tip about adjusting delay for wireless headphones"
+  },
+  "helpTip2": {
+    "message": "0ms에서는 LateFrame이 동작하지 않습니다.",
+    "description": "Help tip about 0 ms delay"
+  },
+  "helpTip3": {
+    "message": "설치 후 열려 있는 YouTube 탭을 한 번 새로고침하세요.",
+    "description": "Help tip about reloading YouTube tabs after install"
+  }
+}

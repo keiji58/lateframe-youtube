@@ -1,0 +1,50 @@
+{
+  "appName": {
+    "message": "LateFrame - Retard vidéo YouTube",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Retarde la vidéo YouTube pour la synchroniser avec le décalage audio des écouteurs Bluetooth.",
+    "description": "Extension short description"
+  },
+  "subtitle": {
+    "message": "Retard vidéo YouTube",
+    "description": "Popup subtitle under the brand name"
+  },
+  "enableToggle": {
+    "message": "Activer LateFrame",
+    "description": "Tooltip for the on/off switch"
+  },
+  "delaySlider": {
+    "message": "Retard vidéo",
+    "description": "Accessible label for the delay slider"
+  },
+  "statusOff": {
+    "message": "Désactivé",
+    "description": "Status when LateFrame is disabled"
+  },
+  "statusZero": {
+    "message": "Réglez un retard supérieur à 0 pour activer",
+    "description": "Status when enabled but delay is 0 ms"
+  },
+  "statusOn": {
+    "message": "Vidéo retardée — synchro audio active",
+    "description": "Status when delay is active"
+  },
+  "howToUse": {
+    "message": "Comment l'utiliser",
+    "description": "Help section summary"
+  },
+  "helpTip1": {
+    "message": "Si le son semble en retard avec des écouteurs sans fil, augmentez le retard jusqu'à ce que les lèvres et la voix correspondent.",
+    "description": "Help tip about adjusting delay for wireless headphones"
+  },
+  "helpTip2": {
+    "message": "À 0 ms, LateFrame ne fait rien.",
+    "description": "Help tip about 0 ms delay"
+  },
+  "helpTip3": {
+    "message": "Après l'installation, rechargez une fois les onglets YouTube ouverts.",
+    "description": "Help tip about reloading YouTube tabs after install"
+  }
+}
