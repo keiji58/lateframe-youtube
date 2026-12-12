@@ -98,7 +98,7 @@ header h1 {
 }
 
 .delay-readout .unit {
-  margin-left: 4px;
+  margin-inline-start: 4px;
   font-size: 14px;
   color: #9aa0a6;
 }

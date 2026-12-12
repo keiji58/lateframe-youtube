@@ -14,6 +14,7 @@ function t(key) {
 
 function applyI18n() {
   document.documentElement.lang = t("@@ui_locale") || "en";
+  document.documentElement.dir = t("@@bidi_dir") || "ltr";
 
   for (const el of document.querySelectorAll("[data-i18n]")) {
     el.textContent = t(el.dataset.i18n);
