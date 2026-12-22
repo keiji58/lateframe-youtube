@@ -14,6 +14,9 @@ const LONG_PRESS_MS = 450;
 const LONG_PRESS_PLAYBACK_RATE = 2;
 const CHROME_SELECTOR =
   ".ytp-chrome-bottom, .ytp-chrome-top, .ytp-button, .ytp-progress-bar-container, .ytp-progress-bar, .ytp-play-button, .ytp-tooltip, .ytp-panel, .ytp-popup";
+/** Links and buttons YouTube puts over the video (end screen, end cards, autoplay prompt). */
+const INTERACTIVE_SELECTOR =
+  'a[href], button, [role="button"], .ytp-ce-element';
 
 /**
  * Delays video display via frame buffer + canvas while audio plays from the source video.
@@ -215,7 +218,10 @@ class FrameDelay {
   }
 
   #isYoutubeChromeTarget(target) {
-    return target instanceof Element && target.closest(CHROME_SELECTOR);
+    return (
+      target instanceof Element &&
+      !!target.closest(`${CHROME_SELECTOR}, ${INTERACTIVE_SELECTOR}`)
+    );
   }
 
   #shouldIgnorePlaybackGesture(event) {
@@ -521,15 +527,18 @@ class FrameDelay {
   #bindVideoEvents() {
     this.#video.addEventListener("pause", this.#onPause);
     this.#video.addEventListener("play", this.#onPlay);
-    this.#video.addEventListener("seeked", this.#onSeeked);
-    this.#video.addEventListener("emptied", this.#onSeeked);
+    this.#video.addEventListener("seeked", this.#resetBuffer);
+    this.#video.addEventListener("emptied", this.#resetBuffer);
+    // Hand the player back to YouTube so end screen clicks are not taken as play/pause.
+    this.#video.addEventListener("ended", this.#resetBuffer);
   }
 
   #unbindVideoEvents() {
     this.#video.removeEventListener("pause", this.#onPause);
     this.#video.removeEventListener("play", this.#onPlay);
-    this.#video.removeEventListener("seeked", this.#onSeeked);
-    this.#video.removeEventListener("emptied", this.#onSeeked);
+    this.#video.removeEventListener("seeked", this.#resetBuffer);
+    this.#video.removeEventListener("emptied", this.#resetBuffer);
+    this.#video.removeEventListener("ended", this.#resetBuffer);
   }
 
   #onPause = () => {
@@ -543,7 +552,7 @@ class FrameDelay {
     }
   };
 
-  #onSeeked = () => {
+  #resetBuffer = () => {
     this.#frameQueue = [];
     this.#bufferReady = false;
     this.#updateVideoVisibility();
